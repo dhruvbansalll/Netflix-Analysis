@@ -113,5 +113,3 @@ GROUP BY actor
 ORDER BY COUNT(*) DESC
 LIMIT 10;
 
-
-
